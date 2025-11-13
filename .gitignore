@@ -1,0 +1,50 @@
+# =========================================
+# ⚙️  NODE & PLAYWRIGHT PROJECT IGNORE FILE
+# =========================================
+
+# --- Node.js dependencies ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Environment files ---
+.env
+.env.local
+.env.*.local
+
+# --- Playwright test artifacts ---
+test-results/
+playwright-report/
+blob-report/
+videos/
+screenshots/
+*.webm
+*.png
+
+# --- User data or runtime-generated files ---
+data/userData.json
+userData.json
+
+# --- System files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs and temporary files ---
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- VS Code config (optional) ---
+.vscode/
+.history/
+
+# --- Coverage reports (if using coverage) ---
+coverage/
+
+# --- OS metadata ---
+ehthumbs.db
+Icon?
+Desktop.ini
